@@ -1,13 +1,13 @@
 {
- "started_utc": "2026-12-01T15:34:11",
+ "started_utc": "2026-12-11T11:01:01",
  "probe": {
   "https://storage.googleapis.com/artplex-recommender-public-artplex-automation/catalog-commerce/filter_data_version.json": [
    200,
-   2517
+   2519
   ],
   "https://artplex.co.kr/": [
    200,
-   336007
+   343170
   ],
   "https://comics-art.co.kr/": [
    200,
@@ -15,49 +15,49 @@
   ],
   "https://bluearchivestore.com/": [
    200,
-   240638
+   240708
   ]
  },
  "steps": {
   "ap_pointer": {
    "base_catalog_file": "filter_data_v20261129_m09_base14_opt.json",
    "base_catalog_sha256": "ecd05c7187f04b26d1e4cd98f7b6e189f12a083feff716349a79140f82d98d03",
-   "catalog_file": "filter_data_v20261201070023_49b371d88aad_opt.json",
-   "catalog_gzip_file": "filter_data_v20261201070023_8f89bface341_opt_gz.json",
-   "catalog_gzip_sha256": "8f89bface34126f7d168c662ea0e3b84ae4032f9aad5c19bf6fa01788adb7f8c",
-   "catalog_sha256": "49b371d88aadbdfa22f627e668631d6a3b325555691a623c242583f17a2bf86d",
-   "catalog_supplement_file": "catalog_supplement_vcf89fcf9a194954433aedf7d.json",
-   "catalog_supplement_product_count": 88,
-   "catalog_supplement_sha256": "cf89fcf9a194954433aedf7d36e7a6ee02702b2cb75ce656b3cacb587a678ce9",
-   "commerce_file": "commerce_v20261201070023_7187871d9daf.json",
-   "commerce_gzip_file": "commerce_v20261201070023_ee5291a0c2bc_gz.json",
-   "commerce_gzip_sha256": "ee5291a0c2bcb5fc91b41a49c3b9d02ca363ff01b8da3bfe8922779168d03f29",
-   "commerce_sha256": "7187871d9daf20cffe1e591f2d3fb000b5a7c538592c494bf5f04715c1464b43",
-   "popularity_file": "popularity_90d_v20261201T070011Z_aef081cdd615.json",
-   "popularity_nonzero_count": 3302,
-   "popularity_sha256": "aef081cdd615a0c524476c75320d880e67cbbd26df378d2326ee2ba9e99c1a81",
-   "product_count": 38822,
+   "catalog_file": "filter_data_v20261211105253_61ba6aed0138_opt.json",
+   "catalog_gzip_file": "filter_data_v20261211105253_49c7c0843348_opt_gz.json",
+   "catalog_gzip_sha256": "49c7c08433487662c90a88b9065397b6cef3d70b74ca7be8d22dd5e7ad2056ed",
+   "catalog_sha256": "61ba6aed0138ae831a0a5aff49fd984052f1bb94d176ad909e9a0838d0c21401",
+   "catalog_supplement_file": "catalog_supplement_vb4c32fbab4349938cba27288.json",
+   "catalog_supplement_product_count": 1036,
+   "catalog_supplement_sha256": "b4c32fbab4349938cba272888f8cd1de5f64c61d52f28a1f9392870af6dc28fb",
+   "commerce_file": "commerce_v20261211105253_62a42ce3c916.json",
+   "commerce_gzip_file": "commerce_v20261211105253_7128bc6e0cc9_gz.json",
+   "commerce_gzip_sha256": "7128bc6e0cc9c721cef5df1e7b955d373f62d19fd839a742703d12e985638387",
+   "commerce_sha256": "62a42ce3c916a8721c31c4ab09b0d9b5582a42d6e90b50047f9fd4ac22a751ac",
+   "popularity_file": "popularity_90d_v20261211T070019Z_81a0b71bb9b9.json",
+   "popularity_nonzero_count": 3338,
+   "popularity_sha256": "81a0b71bb9b99128104e9192958b04f9e25167df95b0e02dd35a80079ed816fe",
+   "product_count": 39770,
    "schema_version": 1,
-   "shipping_file": "shipping_map_v20261201070023_4475cd39603c.json",
-   "shipping_sha256": "4475cd39603c03d4730f9341362894ba3925b6ffa3b9377c862ef9a456353f67",
-   "source_checked_at": "2026-12-01T07:00:23.800146+00:00",
-   "tier1_lean_file": "filter_tier1_lean_avail_v20261201070023_98ba5120342c.json",
-   "tier1_lean_gzip_file": "filter_tier1_lean_avail_v20261201070023_b78c7bc0d714_gz.json",
-   "tier1_lean_gzip_sha256": "b78c7bc0d71451bdc840e87a2a6de631f96c5f56133a4cf5f1db30532e906263",
-   "tier1_lean_sha256": "98ba5120342c05c07af1482350abf914c3640715d90387d2a4f5b3fed1f96c0d",
-   "tier2_detail_file": "filter_tier2_detail_avail_v20261201070023_fd1ae2aa13c0.json",
-   "tier2_detail_gzip_file": "filter_tier2_detail_avail_v20261201070023_9c598fd9928a_gz.json",
-   "tier2_detail_gzip_sha256": "9c598fd9928a0b03b5d0f968c90224866472a888ac0d62a1e1f7941ec50d3b07",
-   "tier2_detail_sha256": "fd1ae2aa13c0bd4a75477358e5113e2a4aaeb23db68e48aad98c03900c7790d8",
-   "tier2_soldout_file": "filter_tier2_soldout_v20261201070023_bfaeeee317fb.json",
-   "tier2_soldout_gzip_file": "filter_tier2_soldout_v20261201070023_e5f401634740_gz.json",
-   "tier2_soldout_gzip_sha256": "e5f4016347407cc3e2fca160da8ad93e5261f1c3aed5b3ea98243ffa9c23376d",
-   "tier2_soldout_sha256": "bfaeeee317fb3709a6b9441ef47f78a00773547c49ad20e07472965779e9fb15",
-   "updated_at": "2026-12-01T07:00:23.800146+00:00"
+   "shipping_file": "shipping_map_v20261211105253_a8a1ca46e55b.json",
+   "shipping_sha256": "a8a1ca46e55b0c13f399d1e3fa21e973a4a68ada16fd001f003881195cc62305",
+   "source_checked_at": "2026-12-11T10:52:53.573337+00:00",
+   "tier1_lean_file": "filter_tier1_lean_avail_v20261211105253_4157403c6e4e.json",
+   "tier1_lean_gzip_file": "filter_tier1_lean_avail_v20261211105253_dcec8f433587_gz.json",
+   "tier1_lean_gzip_sha256": "dcec8f4335877488f5709370e472cc27c9b07fd0e6ce6e56538117a4f1355b19",
+   "tier1_lean_sha256": "4157403c6e4e3a754ddf3f5d731b6a625ee1b981900520f2f71cc87f6935babb",
+   "tier2_detail_file": "filter_tier2_detail_avail_v20261211105253_d3f4d2902712.json",
+   "tier2_detail_gzip_file": "filter_tier2_detail_avail_v20261211105253_734190d51919_gz.json",
+   "tier2_detail_gzip_sha256": "734190d5191907b30230275c10e0d591fa9db1990e8438dca53d634c99ebf0c8",
+   "tier2_detail_sha256": "d3f4d2902712f7a37ad01306de9fbe962a87e3860ff601ea858f3b65bbb14714",
+   "tier2_soldout_file": "filter_tier2_soldout_v20261211105253_6718086769c2.json",
+   "tier2_soldout_gzip_file": "filter_tier2_soldout_v20261211105253_57607cfaab67_gz.json",
+   "tier2_soldout_gzip_sha256": "57607cfaab67be05ceb51ced6bed8855051739da31d91f9d150ce8803aef3471",
+   "tier2_soldout_sha256": "6718086769c2fb3f8122eae5f330fc6470937c6c6c35d983f5ef4b8b21f6a65c",
+   "updated_at": "2026-12-11T10:52:53.573337+00:00"
   },
   "artplex": {
    "ok": true,
-   "items": 38822,
+   "items": 39770,
    "sec": 8
   },
   "ca_sc": {
@@ -66,7 +66,7 @@
     "ca_raw.json": "0개(차단 추정) — 이전 자료 유지",
     "sc_raw.json": "갱신 251개"
    },
-   "sec": 29,
+   "sec": 30,
    "log_tail": "\nca 무직전생 0 pages 0\nca 리제로 0 pages 0\nca Re:제로 0 pages 0\nca 이 멋진 세계에 축복 0 pages 0\nca 코노스바 0 pages 0\nca 노 게임 노 라이프 0 pages 0\nca 청춘 돼지 0 pages 0\nca 유녀전기 0 pages 0\nca 역시 내 청춘 0 pages 0\nca 시원찮은 그녀 0 pages 0\nca 사쿠라장 0 pages 0\nca 에로망가 0 pages 0\nca 내 여동생이 이렇게 0 pages 0\nca 비스크 돌 0 pages 0\nca 비스크돌 0 pages 0\nca 던전에서 만남 0 pages 0\nca 향기로운 꽃 0 pages 0\nca 카오루하나 0 pages 0\nca 중2병 0 pages 0\nca U149 0 pages 0\nsc 251\n"
   },
   "ca_opts": {
@@ -74,5 +74,5 @@
    "result": "코믹스아트 검색 미갱신 — 건너뜀(이전 자료 유지)"
   }
  },
- "finished_utc": "2026-12-01T15:34:55"
+ "finished_utc": "2026-12-11T11:01:45"
 }
