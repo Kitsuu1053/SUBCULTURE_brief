@@ -1,13 +1,13 @@
 {
- "started_utc": "2026-12-11T11:01:01",
+ "started_utc": "2026-12-21T11:01:12",
  "probe": {
   "https://storage.googleapis.com/artplex-recommender-public-artplex-automation/catalog-commerce/filter_data_version.json": [
    200,
-   2519
+   5111
   ],
   "https://artplex.co.kr/": [
    200,
-   343170
+   257785
   ],
   "https://comics-art.co.kr/": [
    200,
@@ -15,50 +15,131 @@
   ],
   "https://bluearchivestore.com/": [
    200,
-   240708
+   241291
   ]
  },
  "steps": {
   "ap_pointer": {
    "base_catalog_file": "filter_data_v20261129_m09_base14_opt.json",
    "base_catalog_sha256": "ecd05c7187f04b26d1e4cd98f7b6e189f12a083feff716349a79140f82d98d03",
-   "catalog_file": "filter_data_v20261211105253_61ba6aed0138_opt.json",
-   "catalog_gzip_file": "filter_data_v20261211105253_49c7c0843348_opt_gz.json",
-   "catalog_gzip_sha256": "49c7c08433487662c90a88b9065397b6cef3d70b74ca7be8d22dd5e7ad2056ed",
-   "catalog_sha256": "61ba6aed0138ae831a0a5aff49fd984052f1bb94d176ad909e9a0838d0c21401",
-   "catalog_supplement_file": "catalog_supplement_vb4c32fbab4349938cba27288.json",
-   "catalog_supplement_product_count": 1036,
-   "catalog_supplement_sha256": "b4c32fbab4349938cba272888f8cd1de5f64c61d52f28a1f9392870af6dc28fb",
-   "commerce_file": "commerce_v20261211105253_62a42ce3c916.json",
-   "commerce_gzip_file": "commerce_v20261211105253_7128bc6e0cc9_gz.json",
-   "commerce_gzip_sha256": "7128bc6e0cc9c721cef5df1e7b955d373f62d19fd839a742703d12e985638387",
-   "commerce_sha256": "62a42ce3c916a8721c31c4ab09b0d9b5582a42d6e90b50047f9fd4ac22a751ac",
-   "popularity_file": "popularity_90d_v20261211T070019Z_81a0b71bb9b9.json",
-   "popularity_nonzero_count": 3338,
-   "popularity_sha256": "81a0b71bb9b99128104e9192958b04f9e25167df95b0e02dd35a80079ed816fe",
-   "product_count": 39770,
+   "catalog_file": "filter_data_v20261221072713_28e70a39088a_opt.json",
+   "catalog_gzip_file": "filter_data_v20261221072713_b51ab8c6e478_opt_gz.json",
+   "catalog_gzip_sha256": "b51ab8c6e47889ab109511d55cd61c09ee29465467e8e29acd72bc2bc92621a4",
+   "catalog_sha256": "28e70a39088a454fdb34e116aee5b7a821381f13425b0d9ac5f32f892e7ecf75",
+   "catalog_supplement_file": "catalog_supplement_vaa255cbb140f857c9b220269.json",
+   "catalog_supplement_product_count": 1781,
+   "catalog_supplement_sha256": "aa255cbb140f857c9b220269081196c150dcd614a6a4c91fca31a8e579fc75eb",
+   "commerce_file": "commerce_v20261221072713_0ed1c0536ed0.json",
+   "commerce_gzip_file": "commerce_v20261221072713_20cf3d555a72_gz.json",
+   "commerce_gzip_sha256": "20cf3d555a7272d669b3c6258804902b1ae770f64347e0841ed594395af46e25",
+   "commerce_sha256": "0ed1c0536ed03a6b7aff8fe1e21b5e2d2a7a4f55fd8b17091235513d3405dd49",
+   "popularity_file": "popularity_90d_v20261221T070016Z_ee311016d7a2.json",
+   "popularity_nonzero_count": 3226,
+   "popularity_sha256": "ee311016d7a2ee085298f9f1a7d55af58695f79aef9bb0440d71684f262edf2a",
+   "product_count": 40515,
    "schema_version": 1,
-   "shipping_file": "shipping_map_v20261211105253_a8a1ca46e55b.json",
-   "shipping_sha256": "a8a1ca46e55b0c13f399d1e3fa21e973a4a68ada16fd001f003881195cc62305",
-   "source_checked_at": "2026-12-11T10:52:53.573337+00:00",
-   "tier1_lean_file": "filter_tier1_lean_avail_v20261211105253_4157403c6e4e.json",
-   "tier1_lean_gzip_file": "filter_tier1_lean_avail_v20261211105253_dcec8f433587_gz.json",
-   "tier1_lean_gzip_sha256": "dcec8f4335877488f5709370e472cc27c9b07fd0e6ce6e56538117a4f1355b19",
-   "tier1_lean_sha256": "4157403c6e4e3a754ddf3f5d731b6a625ee1b981900520f2f71cc87f6935babb",
-   "tier2_detail_file": "filter_tier2_detail_avail_v20261211105253_d3f4d2902712.json",
-   "tier2_detail_gzip_file": "filter_tier2_detail_avail_v20261211105253_734190d51919_gz.json",
-   "tier2_detail_gzip_sha256": "734190d5191907b30230275c10e0d591fa9db1990e8438dca53d634c99ebf0c8",
-   "tier2_detail_sha256": "d3f4d2902712f7a37ad01306de9fbe962a87e3860ff601ea858f3b65bbb14714",
-   "tier2_soldout_file": "filter_tier2_soldout_v20261211105253_6718086769c2.json",
-   "tier2_soldout_gzip_file": "filter_tier2_soldout_v20261211105253_57607cfaab67_gz.json",
-   "tier2_soldout_gzip_sha256": "57607cfaab67be05ceb51ced6bed8855051739da31d91f9d150ce8803aef3471",
-   "tier2_soldout_sha256": "6718086769c2fb3f8122eae5f330fc6470937c6c6c35d983f5ef4b8b21f6a65c",
-   "updated_at": "2026-12-11T10:52:53.573337+00:00"
+   "shipping_file": "shipping_map_v20261221072713_fc1db1db5231.json",
+   "shipping_sha256": "fc1db1db5231055d9bef14d9abf823c25537239b5aebe1f4e58845a69498d663",
+   "skin16_browse_v1": {
+    "depth": 48,
+    "front": {
+     "file": "filter_columns_v1_front_8215466dbe5a291f65762d9f_gz.json",
+     "raw": 446418,
+     "sha256": "8215466dbe5a291f65762d9f1a104efbe8e44710789ad477d8ba932490ef3db2",
+     "size": 117852
+    },
+    "front_br": {
+     "bytes": 100724,
+     "encoding": "br",
+     "file": "filter_columns_v1_front_ddf680edb36cfe47f5b3c51c_br.bin",
+     "plain_bytes": 446418,
+     "plain_sha256": "05635e263db1e5b2bdbdb6ec92b8a37ea8b25bd11eee29432ada361a2a82ef10",
+     "sha256": "ddf680edb36cfe47f5b3c51c2b3049cc03b98893acda846dcb8058f12ce8d567"
+    },
+    "head": 2065,
+    "index": "3b93459d4548100ee3f79541d61921123d8f6773d4858041895e1a3ee410905d",
+    "order": {
+     "file": "filter_columns_v1_order_4387ef144d2ceba500afa8d6_gz.json",
+     "raw": 799757,
+     "sha256": "4387ef144d2ceba500afa8d6b59397c2a9ad6584c09f32de8c18f7b0503779f0",
+     "size": 145984
+    },
+    "order_apoc_br": {
+     "bytes": 98231,
+     "encoding": "br",
+     "file": "filter_columns_v1_order_apoc2_d43ea8d7a6b385bd68d2816d_br.bin",
+     "plain_bytes": 746607,
+     "plain_sha256": "377957908ffc366a96f24f6f4f268d6387d12e99e569319ce1363a416eda56cf",
+     "sha256": "d43ea8d7a6b385bd68d2816d3aa70b8a805a373fa73da1fe5a6a7636b9527f66"
+    },
+    "order_apoc_gz": {
+     "bytes": 124526,
+     "encoding": "gzip",
+     "file": "filter_columns_v1_order_apoc2_150b96fab3c92441c9191853_gz.bin",
+     "plain_bytes": 746607,
+     "plain_sha256": "377957908ffc366a96f24f6f4f268d6387d12e99e569319ce1363a416eda56cf",
+     "sha256": "150b96fab3c92441c9191853d14e17be1c91f5efcfbae5ed475d2c54a88ff93f"
+    },
+    "records": 26849,
+    "source": "cffc19e7e7ab51b25d1a8b849af456dd2aa3a94b6879be0b4fd16fbdab11d7cf",
+    "thumbs_br": {
+     "bytes": 38591,
+     "encoding": "br",
+     "file": "filter_thumbs_v1_abca0e2a9841a382a779735e_br.bin",
+     "plain_bytes": 128057,
+     "plain_sha256": "2f3fc784267a7bb575a9c2beb79d6aafff13775bdc4f97912f16f13352925bcd",
+     "sha256": "abca0e2a9841a382a779735ec9528dad369286cc97a400c5584815dd25cfa80f"
+    },
+    "thumbs_gz": {
+     "file": "filter_thumbs_v1_0308ea77ca1e7d46582b3ca5_gz.json",
+     "raw": 128057,
+     "sha256": "0308ea77ca1e7d46582b3ca55820868b9de659354b91f99c8fcdd45e4f455635",
+     "size": 48329
+    },
+    "titles": {
+     "file": "filter_columns_v1_titles_9996b4d90736343a648f71c2_gz.json",
+     "raw": 806460,
+     "sha256": "9996b4d90736343a648f71c27925ab6bd8e3267051b0793607f0f778acb09819",
+     "size": 209364
+    }
+   },
+   "skin16_columns_v1": {
+    "depth": 48,
+    "head": 2065,
+    "images": {
+     "file": "filter_columns_v1_images_2652830ae010d939285c8f2b_gz.json",
+     "raw": 1139606,
+     "sha256": "2652830ae010d939285c8f2b028d9a790dc3b77a812bc49a399cf25847a79d88",
+     "size": 281999
+    },
+    "index": {
+     "file": "filter_columns_v1_index_3b93459d4548100ee3f79541_gz.json",
+     "raw": 1201541,
+     "sha256": "3b93459d4548100ee3f79541d61921123d8f6773d4858041895e1a3ee410905d",
+     "size": 323263
+    },
+    "records": 26849,
+    "source": "cffc19e7e7ab51b25d1a8b849af456dd2aa3a94b6879be0b4fd16fbdab11d7cf"
+   },
+   "source_checked_at": "2026-12-21T07:27:13.551545+00:00",
+   "tier1_lean_file": "filter_tier1_lean_avail_v20261221072713_cffc19e7e7ab.json",
+   "tier1_lean_gzip_file": "filter_tier1_lean_avail_v20261221072713_31f7cbdb9e96_gz.json",
+   "tier1_lean_gzip_sha256": "31f7cbdb9e9606a5af2acb99a440d9f98912234f73f6611149b2b43afa0398d7",
+   "tier1_lean_sha256": "cffc19e7e7ab51b25d1a8b849af456dd2aa3a94b6879be0b4fd16fbdab11d7cf",
+   "tier2_detail_file": "filter_tier2_detail_avail_v20261221072713_5d13570f4062.json",
+   "tier2_detail_gzip_file": "filter_tier2_detail_avail_v20261221072713_1b43060d58d3_gz.json",
+   "tier2_detail_gzip_sha256": "1b43060d58d33ca5188131a707244e1415ef1220e0c12d8e47d12326933658d4",
+   "tier2_detail_sha256": "5d13570f4062a192e591fe00fb457a98a8250b7e6e2da82591c761c6f0056df5",
+   "tier2_soldout_file": "filter_tier2_soldout_v20261221072713_00227590a92e.json",
+   "tier2_soldout_gzip_file": "filter_tier2_soldout_v20261221072713_19e03edccabc_gz.json",
+   "tier2_soldout_gzip_sha256": "19e03edccabc77a54e8648ab4081ebd762c394cd05c80cf1dbfaad143c7ce46b",
+   "tier2_soldout_sha256": "00227590a92ebd93af73f13f34e448a8b797f8b4387b92b67720ed4568521959",
+   "updated_at": "2026-12-21T07:27:13.551545+00:00"
   },
   "artplex": {
    "ok": true,
-   "items": 39770,
-   "sec": 8
+   "items": 40515,
+   "sec": 9
   },
   "ca_sc": {
    "ok": true,
@@ -74,5 +155,5 @@
    "result": "코믹스아트 검색 미갱신 — 건너뜀(이전 자료 유지)"
   }
  },
- "finished_utc": "2026-12-11T11:01:45"
+ "finished_utc": "2026-12-21T11:01:56"
 }
